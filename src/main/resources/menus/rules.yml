@@ -1,0 +1,29 @@
+title: "<dark_gray>Help » Rules"
+rows: 3
+filler: GRAY_STAINED_GLASS_PANE
+
+items:
+  forbidden:
+    # one item can take several slots
+    slot: [10, 11, 12]
+    material: RED_STAINED_GLASS_PANE
+    name: "<red>Not allowed"
+    lore:
+      - "<gray>• cheats and macros"
+      - "<gray>• insulting other players"
+      - "<gray>• advertising other servers"
+
+  allowed:
+    slot: [14, 15, 16]
+    material: LIME_STAINED_GLASS_PANE
+    name: "<green>Allowed"
+    lore:
+      - "<gray>• having fun"
+      - "<gray>• trading with others"
+
+  back:
+    slot: 22
+    material: ARROW
+    name: "<white>Back"
+    actions:
+      - "[back]"

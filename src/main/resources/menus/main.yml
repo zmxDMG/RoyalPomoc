@@ -1,0 +1,65 @@
+# Every file in menus/ is a separate menu. File name = menu id (/pomoc <id>).
+title: "<dark_gray>Server help"
+rows: 4
+# Background material, "none" = empty slots
+filler: BLACK_STAINED_GLASS_PANE
+
+items:
+  welcome:
+    slot: 4
+    head: "%player%"
+    name: "<gradient:#818cf8:#e879f9>Hi <player>!"
+    lore:
+      - "<gray>Everything you need"
+      - "<gray>to get started"
+
+  commands:
+    slot: 20
+    material: BOOK
+    name: "<yellow>Commands"
+    lore:
+      - "<gray>The most useful commands"
+      - ""
+      - "<white>Click to open"
+    actions:
+      - "[sound] minecraft:ui.button.click"
+      - "[menu] commands"
+
+  rules:
+    slot: 22
+    material: WRITABLE_BOOK
+    name: "<red>Rules"
+    lore:
+      - "<gray>Server rules"
+    actions:
+      - "[sound] minecraft:ui.button.click"
+      - "[menu] rules"
+
+  discord:
+    slot: 24
+    # base64 texture, e.g. the "Value" field from minecraft-heads.com
+    head: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzg3M2MxMmJmZmI1MjUxYTBiODhkNWFlNzVjNzI0N2NiMzlhNzVmZjFhODFjYmU0YzhhMzliMzExZGRlZGEifX19"
+    name: "<#5865f2>Discord"
+    lore:
+      - "<gray>Join our community"
+    actions:
+      - "[close]"
+      - "[message] <white>Discord: <#5865f2><click:open_url:'https://discord.gg/yourserver'>discord.gg/yourserver</click>"
+
+  reload:
+    slot: 31
+    material: COMMAND_BLOCK
+    name: "<red>Reload menus"
+    # only players with this permission can see the item
+    permission: pomoc.reload
+    glow: true
+    actions:
+      - "[player] pomoc reload"
+      - "[close]"
+
+  close:
+    slot: 35
+    material: BARRIER
+    name: "<red>Close"
+    actions:
+      - "[close]"

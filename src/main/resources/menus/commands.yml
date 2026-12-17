@@ -1,0 +1,43 @@
+title: "<dark_gray>Help » Commands"
+rows: 3
+filler: GRAY_STAINED_GLASS_PANE
+
+items:
+  spawn:
+    slot: 10
+    material: COMPASS
+    name: "<yellow>/spawn"
+    lore:
+      - "<gray>Teleport to spawn"
+    actions:
+      - "[player] spawn"
+      - "[close]"
+
+  home:
+    slot: 12
+    material: RED_BED
+    name: "<yellow>/home"
+    lore:
+      - "<gray>Teleport to your home"
+      - "<gray>Set it with <white>/sethome"
+
+  tpa:
+    slot: 14
+    material: ENDER_PEARL
+    name: "<yellow>/tpa <player>"
+    lore:
+      - "<gray>Ask a player for a teleport"
+
+  msg:
+    slot: 16
+    material: PAPER
+    name: "<yellow>/msg <player> <message>"
+    lore:
+      - "<gray>Private message"
+
+  back:
+    slot: 22
+    material: ARROW
+    name: "<white>Back"
+    actions:
+      - "[back]"
