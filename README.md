@@ -8,8 +8,9 @@
 
 # RoyalPomoc
 
-Simple help menu (`/pomoc`, `/help`) as a chest GUI, configured in yml files.<br>
-Made for my server RoyalBlock.
+Simple help menu (`/pomoc`, `/help`) as a chest GUI, configured in yml files.
+
+<img src="assets/menu.png" width="345"> <img src="assets/hover.png" width="408"> <img src="assets/commands.png" width="355">
 
 ## 🔻 Download
 

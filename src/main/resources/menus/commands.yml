@@ -24,14 +24,14 @@ items:
   tpa:
     slot: 14
     material: ENDER_PEARL
-    name: "<yellow>/tpa <player>"
+    name: "<yellow>/tpa [player]"
     lore:
       - "<gray>Ask a player for a teleport"
 
   msg:
     slot: 16
     material: PAPER
-    name: "<yellow>/msg <player> <message>"
+    name: "<yellow>/msg [player] [message]"
     lore:
       - "<gray>Private message"
 
