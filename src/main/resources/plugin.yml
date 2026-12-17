@@ -1,0 +1,18 @@
+name: RoyalPomoc
+version: ${project.version}
+main: pl.royalblock.pomoc.RoyalPomoc
+api-version: '26.2'
+description: Help menu GUI for /pomoc and /help
+authors:
+  - ZMX
+
+permissions:
+  pomoc.use:
+    description: Open the help menu
+    default: true
+  pomoc.reload:
+    description: /pomoc reload
+    default: op
+  pomoc.update:
+    description: Get a message on join when a new version is out
+    default: op
