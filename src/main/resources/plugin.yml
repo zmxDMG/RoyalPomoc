@@ -13,6 +13,9 @@ permissions:
   pomoc.reload:
     description: /pomoc reload
     default: op
+  pomoc.others:
+    description: /pomoc <menu> <player>
+    default: op
   pomoc.update:
     description: Get a message on join when a new version is out
     default: op

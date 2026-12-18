@@ -42,7 +42,7 @@ items:
 ```
 
 Actions: `[menu]`, `[back]`, `[close]`, `[player]`, `[console]`, `[message]`, `[sound]`.<br>
-Reload with `/pomoc reload`.
+Reload with `/pomoc reload`. `/pomoc <menu> <player>` opens a menu for someone else (console, NPCs), needs `pomoc.others`.
 
 ## 🛠 Building
 

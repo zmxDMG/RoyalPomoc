@@ -12,4 +12,5 @@ messages:
   unknown-menu: "<red>Menu <white><menu></white> does not exist"
   no-permission: "<red>You don't have access to this menu"
   players-only: "<red>Only players can use this command"
+  player-offline: "<red>Player <white><player></white> is not online"
   reloaded: "<white>RoyalPomoc reloaded, menus: <gradient:#818cf8:#e879f9><count>"

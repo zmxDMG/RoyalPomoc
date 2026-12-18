@@ -100,7 +100,11 @@ public class MenuManager {
     }
 
     public Component message(String key, String... placeholders) {
-        String raw = plugin.getConfig().getString("messages." + key, key);
+        // bez drugiego argumentu, zeby stare configi braly nowe teksty z jara
+        String raw = plugin.getConfig().getString("messages." + key);
+        if (raw == null) {
+            raw = key;
+        }
         List<TagResolver> tags = new ArrayList<>();
         for (int i = 0; i + 1 < placeholders.length; i += 2) {
             tags.add(Placeholder.unparsed(placeholders[i], placeholders[i + 1]));
